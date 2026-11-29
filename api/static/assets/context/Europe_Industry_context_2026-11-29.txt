@@ -1,0 +1,398 @@
+[TITLE]AP bets big on space economy with India's first integrated space city near Sriharikota:
+[TEXT]
+The project seeks to leverage the existing launch infrastructure while building a dedicated industrial ecosystem around it
+[Source link]: https://timesofindia.indiatimes.com/city/vijayawada/ap-bets-big-on-space-economy-with-indias-first-integrated-space-city-near-sriharikota/articleshow/136231852.cms
+
+
+[TITLE]TSMC unveils AI Design Kit to speed up chip development:
+[TEXT]
+The foundry's new toolkit feeds its own design rules to AI systems, targeting 3 to 6 times efficiency gains and shorter chip cycles
+
+TSMC wants AI to help design the chips that run AI. The world’s most prominent contract chipmaker has launched the TSMC AI Design Kit (ADK), a tool built to let artificial intelligence take on more of the grunt work in chip design.
+
+The pitch is speed. TSMC says the kit could lift digital design efficiency by 3 to 5 times and push analog/RF design efficiency as high as 6 times. In an industry where AI accelerator demand keeps outrunning supply, shaving months off development is a big deal.
+
+What the ADK actually does
+
+Chip designers already work with something called a Process Design Kit, or PDK. Think of it as the rulebook for a specific manufacturing process: what shapes are allowed, how close wires can sit, how transistors behave.
+
+The ADK sits on top of that rulebook. TSMC calls it a “technology knowledge layer,” and its job is to hand AI systems the foundry’s specific design rules along with historical data.
+
+With that context loaded in, AI systems can run design iterations, optimizations and analyses on their own. That is the core of what the industry is calling agentic design automation: software that does not just answer questions but carries out multistep tasks.
+
+TSMC frames this as a philosophical shift. For decades, foundry knowledge lived in static documentation that engineers had to read, interpret and apply. The ADK turns that proprietary knowledge into something AI can process directly.
+
+The numbers and the timeline
+
+The kit debuted at TSMC’s 2026 Open Innovation Platform (OIP) events in September 2026. It was showcased at workshops across several regions, including Japan and Europe.
+
+The headline figures are projected efficiency gains:
+
+AI, tech, and the markets they move—in one daily briefing. Daily. Free. Join 34,000+ readers across crypto, finance, and policy. Email address Subscribe free We respect your privacy. Unsubscribe anytime.
+
+Digital design: 3 to 5 times more efficient.
+
+Analog/RF design: up to 6 times more efficient.
+
+The analog number is the eye-catcher. Analog and radio-frequency circuits have long been seen as the more hand-crafted side of chip design, so the bigger projected gain there is notable.
+
+TSMC’s broader goal is to compress typical chip development timelines from around 18 months to 12 months or less.
+
+The ADK also connects to TSMC’s next major process node. The A14 process design kit, version 0.9, is expected to be available for customer design work by late November 2026. TSMC is targeting risk production in late 2027 and volume production by late 2028.
+
+Partners, not replacements
+
+TSMC is not trying to replace the existing design software stack. The ADK works alongside Electronic Design Automation (EDA) tools from Synopsys, Cadence and Siemens EDA.
+
+Those three vendors have integrated certified workflows compatible with TSMC’s advanced nodes, including A14. For chip designers, that means the AI layer plugs into tools they already use rather than forcing a migration to something new.
+
+TSMC also says the ADK is meant to augment engineers, not replace them, and that expertise remains central to the design process.
+
+What this means
+
+For TSMC’s customers, the most concrete benefit is time. If a design cycle shrinks from around 18 months toward 12 months or less, companies building AI accelerators could iterate faster and respond to shifting demand with less lag.
+
+There are open questions too. Efficiency multipliers announced at a launch event are projections, not guarantees. Analog design, in particular, has historically relied on experienced human intuition, so the claimed up to 6 times improvement will draw scrutiny once customers put it to work.
+
+The next checkpoints are clear. The A14 design kit version 0.9 is expected by late November 2026, risk production is targeted for late 2027, and volume production is slated for late 2028.
+[Source link]: https://cryptobriefing.com/tsmc-unveils-ai-design-kit/
+
+
+[TITLE]CM Devendra Fadnavis directs setting up of Maharashtra-Lower Saxony Joint Working Group to boost partnership:
+[TEXT]
+CM Fadnavis presented an action plan for cooperation between the two states.
+
+MUMBAI: CM Devendra Fadnavis on Friday said German companies should set up research and development centers along with production in Maharashtra and serve the markets worldwide. Maharashtra's economic strength, skilled manpower, rapidly expanding market and diverse industrial ecosystem provide huge investment opportunities for industries in the German state of Lower Saxony in the state, CM Fadnavis said during a meeting with Olaf Lies, Minister President of Lower Saxony.CM Fadnavis presented an action plan for cooperation between the two states and said a 'Maharashtra-Lower Saxony Joint Working Group' comprising senior government officials, industry representatives and academic institutions should be established to give concrete form to the partnership. Lies said he has come to India with a strong delegation from Lower Saxony and there is a simple reason for this: India is becoming increasingly important for their economy - and Maharashtra is one of their key partners in India.“The combined economies of Maharashtra and Lower Saxony are worth around US$1 trillion. Maharashtra contributes around 15% to the country’s GDP and attracts around one-third of the country’s foreign direct investment. Maharashtra has set a target of becoming a US$1 trillion economy by 2030 and a US$5 trillion economy by 2047.Volkswagen is an important industrial link between Maharashtra and Lower Saxony in the areas of advanced manufacturing and future vehicle technology.The state govt has approved the modernization of manufacturing facilities at Chakan and a new investment program for electric and hybrid vehicles. The state aims to make Maharashtra a global hub for vehicle manufacturing, engineering, product development, testing and exports. There are also wide opportunities for cooperation in the areas of precision engineering, industrial automation, robotics, semiconductors, batteries, aerospace and industrial artificial intelligence,” CM Fadnavis said.Lies said that the main objective of this visit is to broaden and deepen economic cooperation with Maharashtra. “Both states have great potential in the automotive industry, defense and security technology, digitalization, artificial intelligence, construction and renewable energy sectors. Focus will be on strengthening ties between industry, researchers and citizens while strengthening existing investments. Volkswagen has invested
+[Source link]: https://timesofindia.indiatimes.com/city/mumbai/cm-devendra-fadnavis-directs-setting-up-of-maharashtra-lower-saxony-joint-working-group-to-boost-partnership/articleshow/136219921.cms
+
+
+[TITLE]Maharashtra's CM Fadnavis Encourages German Firms to Invest in Manufacturing and R&D:
+[TEXT]
+Synopsis
+
+Maharashtra Chief Minister Devendra Fadnavis met with Olaf Lies to promote economic cooperation between Maharashtra and Lower Saxony. Fadnavis urged German companies to set up manufacturing and R&D centers in various sectors. Both leaders discussed collaboration opportunities in green energy and automotive industries to strengthen their economies. Lies noted the significance of Volkswagen's investment in Maharashtra and its future expansion plans.
+[Source link]: https://m.economictimes.com/news/india/fadnavis-invites-german-firms-to-set-up-manufacturing-rd-centres-in-maharashtra/articleshow/136219973.cms
+
+
+===== Company info for companies mentioned in news =====
+
+Company name: tsmc
+symbol: KI0.F
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795929433
+name: tsmc
+------------------------------------------------------------------
+
+================================================================================
+
+[TITLE]COINSQUARE LTD. AND COINSQUARE CAPITAL MARKETS LTD. and ONTARIO SECURITIES COMMISSION, File No. 2026-35:
+[TEXT]
+TORONTO, Nov. 24, 2026 /CNW/ -- The Tribunal issued its Reasons for Decision in the above-named matter. A copy of the Reasons for Decision dated November
+
+This story appeared on financialpost.com , 2026-11-24 21:29:56.
+[Source link]: https://biztoc.com/x/b01b338884e61538
+
+
+===== Company info for companies mentioned in news =====
+
+Company name: coinsquare capital markets ltd
+name: coinsquare capital markets ltd
+symbol: None
+error: 422 Client Error: Unprocessable Entity for url: https://finnhub.io/api/v1/search?q=coinsquare+capital+markets+ltd&token=d36pnjpr01qtvbtinv3gd36pnjpr01qtvbtinv40
+------------------------------------------------------------------
+
+Company name: coinsquare ltd
+name: coinsquare ltd
+symbol: None
+note: no reliable listing found
+------------------------------------------------------------------
+
+Company name: ontario securities commission
+name: ontario securities commission
+symbol: None
+error: 422 Client Error: Unprocessable Entity for url: https://finnhub.io/api/v1/search?q=ontario+securities+commission&token=d36pnjpr01qtvbtinv3gd36pnjpr01qtvbtinv40
+------------------------------------------------------------------
+
+================================================================================
+
+[TITLE]Univers expands global Physical AI ecosystem to make critical infrastructure intelligent:
+[TEXT]
+Univers expands global Physical AI ecosystem to make critical infrastructure intelligent
+
+Partnerships with World Green Building Council, Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping and XIBER Energy Solutions extend Physical AI across buildings, maritime and industry, building on Univers' growing global ecosystemAntalya, Türkiye (ANTARA/PRNewswire)- Univers, a Singapore-headquartered global leader in Physical AI for intelligent infrastructure, today announced three separate global partnerships, each aimed at accelerating the application of Physical AI across the built environment, maritime and industrial operations.The separate agreements with World Green Building Council, Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping and XIBER Energy Solutions were signed at the Singapore Pavilion at COP31, with the signing ceremony witnessed by Singapore's Minister for Sustainability and the Environment Grace Fu. While distinct in scope, the three collaborations extend the application of Physical AI across major areas of the physical economy: the built environment, maritime and industrial operations.As energy and infrastructure systems become more electrified and interconnected, the challenge is shifting from climate ambition to implementation. Univers's Platform for Physical AI connects operational technology, information technology and AI to help organisations understand, optimise and orchestrate complex physical systems at scale."The world has set its climate ambitions. The next challenge is implementation across the physical economy. By combining our partners' deep domain expertise with Univers's Physical AI capabilities, we can help countries accelerate the energy transition towards energy systems that are sustainable, resilient, affordable and sovereign, while scaling proven approaches across markets."As World Green Building Council's first AI Global Knowledge Partner, Univers will work with its global network to advance the role of AI in more intelligent building operations and sustainable infrastructure. The partnership creates an opportunity to bring Physical AI expertise into a global network focused on accelerating built-environment decarbonisation."Decarbonising the built environment requires us to go beyond measuring performance to continuously improving how buildings actually operate. This partnership will explore how AI can enable buildings to become more intelligent, responsive and sustainable at scale."Through its partnership with XIBER Energy Solutions, TESYA Group's in-house decarbonisation start-up, Univers will implement Physical AI across XIBER Energy Solutions' global industrial and manufacturing customer base, helping businesses improve energy and operational performance and reduce emissions."Industrial decarbonisation has to deliver tangible results on the factory floor. Bringing AI together with real operational and energy data can help manufacturers improve productivity and energy performance while reducing emissions."Univers will also become one of the first AI partners of the Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping, working together on systemic maritime decarbonisation. The collaboration will explore how AI can improve maritime operations, including through a Return on Intelligence framework focused on the economic and environmental value of more intelligent operational decisions."Maritime decarbonisation is a systems challenge. AI has the potential to connect decisions across vessels, fuels, ports and operations, translating intelligence into measurable operational, economic and environmental outcomes."The partnerships also coincide with the launch of Univers' newframework at COP31, which proposes a new way for businesses to assess the value created by AI in physical operations. The framework is explored in a new whitepaper with input from Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping. Entitled, it is being launched at COP31 with perspectives from across the transport, energy and financial ecosystem."Rather than measuring AI primarily through technology performance or emissions reduction,looks at how better operational decisions create enterprise value, including through improved capital productivity, stronger operating economics, new revenue opportunities and the removal of constraints to growth."The COP31 partnerships form part of a wider expansion of Univers's Physical AI ecosystem and build upon partnerships signed ahead of COP31.Ahead of COP31, Univers expanded its partnership with Voltalis in Europe to turn commercial building portfolios into flexible grid assets. Following the strong start in the UK and France announced in June, the partners are now beginning to explore opportunities in new regions. The collaboration brings together demand-side flexibility and Physical AI to help buildings respond more intelligently to grid and market conditions.In Singapore, Univers is also deepening its strategic partnership with SBS Transit, extending its collaboration into Physical AI for energy and operations, beginning with e-bus operations and exploring applications in rail maintenance.Together, these distinct collaborations extend Univers's Physical AI ecosystem across buildings, energy, public transport, maritime and industry, demonstrating how intelligence can be applied to real-world infrastructure and scaled across sectors and markets.Univers is a global leader in Physical AI for energy and infrastructure. Its Platform for Physical AI brings together operational technology, information technology and AI to help organisations understand, optimise and orchestrate complex physical systems. Headquartered in Singapore and operating globally, Univers works across energy, buildings, transportation and industry to make infrastructure more intelligent, efficient, resilient and sustainable. Currently, over 450 million devices and sensors are connected and approximately 20% of global renewable capacity runs through Univers's technology across 45 markets around the world.
+[Source link]: https://en.antaranews.com/news/445767/univers-expands-global-physical-ai-ecosystem-to-make-critical-infrastructure-intelligent
+
+
+[TITLE]Raising India's stakes in the global space industry: Here's what it takes:
+[TEXT]
+Mint Editorial Board
+
+The Mint Editorial Board is a panel of editorial writers with expertise across diverse domains of relevance to the newspaper’s opinion readers. The Board draws on long years of experience in business, financial and economic journalism, apart from other professional fields, although each member’s record of coverage, analysis and commentary would reveal far broader interests. This panel keeps itself in tune with the news as it unfolds and aims to reflect Mint’s views, but cannot claim a daily consensus on every issue of debate that matters. As a matter of routine, the Mint Editorial Board produces the newspaper’s Quick Edit, a snappy daily comment on pressing issues, and Our View, a full-length editorial on an issue that demands urgent attention. These are often matters of policy but cover a lot more, as readers may attest. The Board’s mission in expressing opinions, done in the spirit of a "nation in conversation with itself", is aligned with that of Mint: to be "an unbiased and clear-minded chronicler of the Indian Dream".
+[Source link]: https://www.livemint.com/opinion/online-views/raising-indias-stakes-in-the-global-space-industry-heres-what-it-takes-11795706385311.html
+
+
+[TITLE]Standard Chartered: Oil Needs a New Shock to Fall Further:
+[TEXT]
+Oil prices continued to recover from their recent slump, with renewed Middle East supply threats outweighing earlier global surplus concerns. Brent crude for January delivery climbed 1.3% to trade at $95.90 per barrel at 12.00 pm ET on Thursday, a sharp rise after closing at $89.37/bbl on Monday while the corresponding WTI crude contract was up 1.2% to change hands at $84.65/ bbl. Yemen's Houthi forces claimed on Wednesday that their strikes on Saudi Arabia's Ras Tanura oil refinery and export complex caused fires, with satellite imagery from NASA and Planet Labs revealing thick black smoke over the site. The Houthis also claimed multiple strikes on Riyadh's financial district, where Saudi civil defense reported 11 people were injured on Tuesday after a strike hit a tower housing the Public Investment Fund for the second time in under a week. U.S. commercial crude oil inventories rose by 1.1 million barrels to 418.9 million barrels in the week ended November 20, marking a third consecutive weekly build as higher net imports and domestic output outweighed increased refinery runs while crude exports dropped to their lowest level since early August amid higher freight costs and softer Asian demand. Traders will be watching the November 29 OPEC+ ministerial meeting, where members are set to discuss 2027 production policy amid competing views on potential supply surpluses and internal quota disputes.
+
+And now, oil and commodity experts at Standard Chartered have weighed in, saying that oil prices are unlikely to sink below recent lows, with further downside needing clearer evidence of sustained inventory builds or a faster recovery in physical supply, even as the geopolitical uncertainty continues to complicate the outlook. Brent crude spent much of the past week consolidating around the low $90s/bbl, following a sharp correction from the late-October highs, before slipping below $90/bbl on Monday with the $89.37/bbl settlement the lowest in nearly three months.
+
+Related: Goldman Sachs Sees U.S. Natural Gas Demand Surging on Data Center Boom
+
+According to the analysts, the price action reflects the increasingly entrenched bearish fundamental narrative, which was reinforced by the IEA’s substantial upward revision to Q4 supply. The IEA raised its Q4 supply estimate by 3.3mb/d in its November Oil Market Report, reflecting a faster recovery in Gulf production and exports than previously expected. This has reinforced expectations of a return to surplus by the end of the year, coupled with a more substantial build in 2027. However, StanChart says that the recent price correction has already discounted much of the anticipated supply surplus, implying that a sustained move lower may require evidence that the surplus will emerge sooner, be larger, or persist for longer than currently expected, rather than simply confirming existing forecasts.
+
+That said, there’s an ongoing broad decline across refined product prices, refining margins and freight rates, suggesting that some of the exceptional tightness associated with geopolitical disruptions is beginning to unwind. According to StanChart, European jet fuel (NWE Jet CIF cargo balance of month) and Asian fuel oil (Singapore 380 M1) prices declined 24% and 31% MTD, respectively, while the European diesel crack (ICE gasoil/Brent spread) has fallen 21%, indicating that the adjustment extends beyond falling crude prices.
+
+Refining economics have also weakened, with both Asian FCC margins and NWE hydrocracking margins down 25% MTD. Meanwhile, Middle East-to-China (TD3C) clean product freight rates have declined 27%, while dirty VLCC freight rates on the Gulf-to-China route have fallen 55% MTD. These developments provide increasingly broad evidence of easing market stress, although absolute prices and transportation costs remain elevated.
+
+However, the gradual easing of physical market tightness continues against a backdrop of uncertain diplomatic progress between Washington and Tehran, with the latest spate of attacks on regional energy infrastructure and shipping underscoring the vulnerability of the physical supply recovery. The muted price response suggests that the market is increasingly discounting persistent hostilities in the absence of material additional supply losses.
+
+StanChart has predicted that a diplomatic breakthrough could accelerate the resumption of physical flows and reinforce downward price pressure, while renewed disruptions to export infrastructure or maritime routes could quickly challenge expectations of a surplus. Continued attacks on Russian energy infrastructure also constrain the recovery in middle distillate availability, even as broader crude supply conditions improve.
+
+Meanwhile, OPEC+ meets on Sunday, three months after it completed the rollback of 1.65 million bpd of voluntary cuts with a final 188,000 bpd increase in September. The group then agreed to hold September targets through December, according to Rystad Energy. StanChart says members now have to decide whether to add barrels, hold steady or cut again as surplus forecasts grow. They also have to settle their 2027 production baselines without splitting the group. Iraq's weight in the group grew when the UAE left in May, "although not necessarily its formal influence," the bank says. Baghdad has a long record of producing above its quota and wants OPEC+ to recognize its higher production capacity. Recent OPEC+ meetings have barely moved prices. StanChart says Sunday's could, particularly if members agree to act together on supply again.
+
+The analysts note that the UAE’s departure in May has increased the relative importance of Iraq, although not necessarily its formal influence. Iraq has historically been among the group’s least compliant members on quotas and is seeking recognition of its higher production capacity. StanChart says that whereas recent OPEC+ meetings have elicited little market reaction, the Sunday meeting could prove more consequential for near-term crude prices, particularly if it signals a renewed and collective willingness to manage supply in response to an increasingly bearish balance.
+
+By Alex Kimani for Oilprice.com
+
+More Top Reads From Oilprice.com
+[Source link]: https://oilprice.com/Energy/Oil-Prices/Standard-Chartered-Oil-Needs-a-New-Shock-to-Fall-Further.html
+
+
+[TITLE]Over 70,000 km by Plane a Year: Travel Influencers Are Blowing Their Carbon Budgets and encouraging Europeans to Do the Same:
+[TEXT]
+Influencers flew mostly long-haul flights (49%) and an average of 72,244 km each, roughly equivalent to circumnavigating the globe twice.
+
+EasyJet, Air France, Aer Lingus are among the airlines that spend the most on social media, including via influencers.
+
+Travel influencers have a disproportionate climate footprint, generating an average of 10.0t of CO₂e emissions each just from flights in 2025, according to a new report by T3 Transportation Think Tank, commissioned by T&E. This is 16.7 times higher than the average European’s four leisure round trips and around 0.6 t CO₂e per tourist each year across all modes of transport for the 95% of their trips taking place in the EU. This does not yet include the travel emissions of the people they influenced.
+
+The study tracks 25 primarily European and US travel influencers representing millions of followers, and examines their role in the advertising strategy of airlines. Influencers took an average of 16 flights per year, visiting four times as many destinations as a standard European.
+
+The study shows that influencers predominantly take long-haul flights (49%) over medium (24%) and short-haul (27%) journeys. Long-haul flying is the most polluting form of transport: an economy long-haul flight generates roughly three to four times more emissions than a short-haul flight.
+
+In total, these influencers flew a total distance of 1.8 million kilometers in 2025, equivalent to approximately 45 trips around the globe. Individually, each influencer flew an average of 72,244 km, equivalent to 34 return holiday flights between Paris and Athens.
+
+Travel influencers are frequent flyers, with a disproportionate climate footprint. They regularly post
+[Source link]: https://cleantechnica.com/2026/11/26/over-70000-km-by-plane-a-year-travel-influencers-are-blowing-their-carbon-budgets-and-encouraging-europeans-to-do-the-same/
+
+
+===== Company info for companies mentioned in news =====
+
+Company name: aer lingus
+name: aer lingus
+symbol: None
+note: no reliable listing found
+------------------------------------------------------------------
+
+Company name: air france
+symbol: AF.PA
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795929439
+name: air france
+------------------------------------------------------------------
+
+Company name: easyjet
+symbol: EZJ.L
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795929441
+name: easyjet
+------------------------------------------------------------------
+
+Company name: isro
+symbol: ISRO.TA
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795929444
+name: isro
+------------------------------------------------------------------
+
+Company name: standard chartered
+symbol: STAN.L
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795929446
+name: standard chartered
+------------------------------------------------------------------
+
+Company name: univers
+symbol: UMG.AS
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795929449
+name: univers
+------------------------------------------------------------------
+
+================================================================================
+
+[TITLE]Will Taiwan vote to revive nuclear power – and why does that matter for AI?:
+[TEXT]
+Voters will decide whether to scrap the country’s ‘nuclear-free homeland’ policy on Saturday.
+
+Share Will Taiwan vote to revive nuclear power – and why does that matter for AI? on social media
+
+Voters in Taiwan are set to decide whether to bring back nuclear power – 18 months after its last operational reactor was shut down.
+
+A referendum on the issue is being held alongside local elections on Saturday. It is the island’s fourth vote on nuclear power in just eight years.
+
+It comes as demand for electricity to fuel the country’s burgeoning computer chip industry soars and concern grows
+[Source link]: https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai
+
+
+[TITLE]Big Electricity Users Say Grid Operator Handed Local Utilities $3.8 Billion In Power Lines Without Bids:
+[TEXT]
+Industrial power users want federal regulators to force a regional grid operator to let competitors bid on four new power lines.
+
+Southwest Power Pool (SPP) skipped competitive bidding on
+[Source link]: https://dailycaller.com/2026/11/27/southwest-power-pool-ferc-complaint-competitive-bidding-transmission-lines/
+
+
+[TITLE]AP govt weighs floor space index hike in Amaravati to address farmers’ concerns:
+[TEXT]
+Farmers have long sought parity with neighbouring urban centres such as Vijayawada, Guntur and Mangalagiri-Tadepalli, arguing that the existing FSI in Amaravati is considerably lower. Pic:Suman Reddy D
+
+Vijayawada
+
+:
+
+Andhra Pradesh govt is considering an enhancement of the floor space index (FSI) in Amaravati to address the long-pending demand of farmers who surrendered their land for the capital city under the land pooling scheme.Reviewing the proposed changes and their implications at the CRDA office on Friday, municipal administration and urban development minister P Narayana discussed the extent to which the FSI could be increased and the possible impact of revising the existing development norms. The govt is understood to be examining the proposal in response to concerns raised by land-pooling farmers over the limited construction potential of their returnable plots.Farmers have long sought parity with neighbouring urban centres such as Vijayawada, Guntur and Mangalagiri-Tadepalli, arguing that the existing FSI in Amaravati is considerably lower. While the FSI in Amaravati ranges from 1.4 to 2.8, depending on plot size and location, development norms in neighbouring urban areas are significantly higher. Vijayawada’s FSI has reportedly been enhanced to 6.4.Under the existing norms, plots measuring more than 6,000 square yards in Amaravati are eligible for an FSI of 2.8, while smaller plots are restricted to 1.4.Farmers point out that a 1,600-square-yard plot in Amaravati permits construction of around 32,000 sq ft, compared with nearly 51,000 sq ft in neighbouring Tadepalli.They argue that the disparity limits the commercial potential of their returnable plots and makes it difficult to attract builders and developers, thereby undermining the value of the land received under the pooling arrangement. The issue also figured in earlier meetings of the three-member committee comprising Narayana, Union minister Pemmasani Chandrasekhar and Tadikonda MLA Tenali Sravan Kumar. While farmers have pressed for FSI parity with neighbouring urban areas, officials have cautioned that an indiscriminate increase could affect Amaravati’s master plan and established urban planning standards.Narayana has already held consultations with representatives of capital-region farmers to understand their concerns and gather feedback on the proposed revision. The latest review focused on the possible extent of the FSI enhancement and its implications for urban planning. The govt is now preparing to take a decision broadly in line with the feedback received from farmers. Narayana said a final decision would be taken after obtaining the approval of chief minister N Chandrababu Naidu
+[Source link]: https://timesofindia.indiatimes.com/city/vijayawada/ap-govt-weighs-floor-space-index-hike-in-amaravati-to-address-farmers-concerns/articleshow/136230157.cms
+
+
+[TITLE]NHAI revives Madurai ring road plan, proposes six-lane highway to Dharmapuri:
+[TEXT]
+Nhai Plans Ring Road Extension, Six-lane Highway To Madurai
+
+Madurai
+
+:
+
+Motorists travelling between Bengaluru and southern Tamil Nadu could soon have a wider highway and an alternative route around Madurai, with the National Highways Authority of India (NHAI) initiating two projects covering 339km.On Thursday, NHAI invited bids to prepare detailed project reports (DPRs) for widening the Dharmapuri-Samayanallur highway (NH-44) to six lanes and developing the second phase of Madurai’s outer ring road (NH-744A).The highway expansion will cover approximately 286km through Salem, Namakkal, Karur and Dindigul. Besides facilitating overtaking and reducing congestion on the existing four-lane carriageway, it could shorten journeys between Bengaluru and southern districts.Madurai MP Su Venkatesan had approached Union highways minister Nitin Gadkari in Feb 2025 seeking expansion of the Dindigul-Samayanallur section, citing increasing traffic and safety concerns. The latest proposal covers a substantially longer corridor.The ring road project involves constructing a 53.2km four-lane greenfield highway between Thamaraipatti and T Pudupatti near Tirumangalam. Together with the operational 30km Vadipatti-Thamaraipatti section, it would create an 83km bypass connecting major highways serving Trichy, Dindigul and southern districts, including Virudhunagar, Tirunelveli and Tuticorin.The second phase has been on the Centre’s agenda since at least 2019. NHAI floated a consultancy tender in April 2025 but annulled it on Aug 6, citing “administrative reasons”. The proposed corridor requires substantial land acquisition and statutory clearances.The Rs1,024-crore first phase, inaugurated on Oct 11, features service roads, flyovers, underpasses, AI-enabled traffic monitoring systems and a wildlife overpass. It was completed more than four years behind schedule.However, attracting commercial vehicles to the new corridors remains a challenge. Higher toll charges and inadequate roadside amenities have prompted several transport operators to continue using conventional routes through Madurai, limiting congestion relief.Bids close on Jan 8, 2027, and the selected consultant will have a year to prepare the reports. Construction costs and implementation timelines are yet to be announced.
+[Source link]: https://timesofindia.indiatimes.com/city/madurai/nhai-revives-madurai-ring-road-plan-proposes-six-lane-highway-to-dharmapuri/articleshow/136228140.cms
+
+
+No companies mentioned in this section
+
+================================================================================
+
+[TITLE]AP bets big on space economy with India's first integrated space city near Sriharikota:
+[TEXT]
+The project seeks to leverage the existing launch infrastructure while building a dedicated industrial ecosystem around it
+[Source link]: https://timesofindia.indiatimes.com/city/vijayawada/ap-bets-big-on-space-economy-with-indias-first-integrated-space-city-near-sriharikota/articleshow/136231852.cms
+
+
+[TITLE]SpaceX's 1 million satellites: Environmental risks, space junk and AI data centres:
+[TEXT]
+The US Federal Communications Commission authorised Elon Musk's SpaceX on Wednesday to deploy 1 million satellites to support data centres in space, a fleet that would dwarf the total number of active satellites currently orbiting Earth.
+
+The ​FCC said it was approving the SpaceX Starmind constellation to help meet rapidly growing demand for AI computing.
+
+SpaceX's Starlink pioneered the era of large satellite networks, known ‌as megaconstellations, with rivals including Amazon and Chinese operators developing similar systems.
+
+But putting satellites into orbit on ​the scale envisaged by Starmind would take the boom to a new level, intensifying concerns among scientists
+[Source link]: https://www.thehindubusinessline.com/news/science/spacex-gets-approval-for-1-million-satellites-what-it-means-for-earths-environment/article71751720.ece
+
+
+[TITLE]Germany reaches metalworking wage deal amid industrial crisis:
+[TEXT]
+Germany reaches metalworking wage deal amid industrial crisis
+
+BERLIN
+
+Employees of German car producer Porsche hold a banner as they take part in a 24-hours strike organized by German metal workers union IG Metall in front of the Porsche plant in Stuttgart, southern Germany, on Nov. 23, 2026.(Photo by THOMAS KIENZLE / AFP)
+
+Powerful German trade union IG Metall and the employers’ association for the metal and electrical engineering sectors reached a framework deal on salary rises on Nov. 26, after marathon talks held against a backdrop of industrial crisis.
+
+Employees covered by the agreement will receive an initial pay rise of 2 percent from next May, followed by a 2.3 percent increase a year later.
+
+They will also receive, in March of next year, a one-off payment of between 150 and 450 euros, depending on the net profit margin the group obtains, IG Metall said in a statement.
+
+This agreement runs to the end of November 2028, thereby covering 25 months, Gesamtmetall, the umbrella organization for the sector’s employers’ associations, said in a separate statement.
+
+Trade unions and employers have also agreed on a mechanism which, according to Gesamtmetall, permits the “use of collective bargaining measures to reduce costs in return for commitments regarding investment, products or technologies which offer long-term employment prospects” in Germany.
+
+That agreement follows two rounds of strikes which IG Metall says involved nearly 1 million workers, as well as marathon talks lasting more than 24 hours in Mannheim, an industrial stronghold in Germany’s southwest.
+
+This second agreement is a pilot accord initially valid for two major industrial regions, but subsequently set to apply nationwide to 3.7 million employees in the automotive, electrical and electronics, aerospace, defense and mechanical engineering sectors.
+[Source link]: https://www.hurriyetdailynews.com/germany-reaches-metalworking-wage-deal-amid-industrial-crisis-229906
+
+
+[TITLE]Industrial parks, renewables, automotive and engineering lead Tamil Nadu’s ₹58,214 crore investment commitments:
+[TEXT]
+Tamil Nadu’s latest round of investment commitments reflects a broad-based expansion of its industrial ecosystem, with investments spanning industrial infrastructure, renewable energy, automotive manufacturing, critical engineering, textiles, aerospace and defence, and electronics and semiconductors.
+
+The 78 MoUs signed at the VETTRI Tamil Nadu Investment & Conversion Conclave presided over by Chief Minister C. Joseph Vijay represented ₹58,214 crore in proposed investments and has the potential to generate 65,786 jobs. In addition, the Chief Minister C Joseph Vijay laid the foundation stone for 15 projects, the Industries department said.
+
+In the first 200 days of the TVK Government, a total of 190 MoUs were signed; ₹1.73 lakh crore investment commitment and 1.98 lakh employment commitments. The number of MoUs signed since May 2026 was 112 MoUs with 83 MoUs converted - a conversion rate of 74.1 per cent, the department said.
+
+The top three investors at the second Vettri Conclave were CSE Development (India) Pvt ltd, the Indian project development arm of the Cleantech Solar Group, with ₹8,140 crore commitment, followed by JM Baxi Group (₹5,200 crore) and Avigna (₹5,000 crore).
+
+Industrial Parks and Logistics emerged as the largest investment segment, accounting for ₹15,250 crore across six MoUs, representing 26 per cent of the total investment value. Renewable energy followed with ₹11,142 crore across five MoUs, accounting for 19 per cent of the investment commitments. Other major sectors include automotive, critical engineering, textiles, aerospace and Defence.
+
+Global investors
+
+The conclave also witnessed 14 foreign investment MoUs from seven countries: Brazil, Finland, Germany, Singapore, South Korea, Sweden and the United States, representing ₹14,798 crore in proposed investments.
+
+State Industries Minister S Keerthana in her inaugural address said, “”Our real competition is not another state, but the world’s leading manufacturing economies. Tamil Nadu welcomed healthy competition but remained focused on a larger ambition: competing with the world’s leading manufacturing economies.”
+
+“With nine new trade agreements, our real competition is not another state. It is the world’s leading manufacturing economy. For us, investment must translate into productive employment, better incomes and opportunities for our people. We are not chasing jobless growth,” she said.
+
+Industry Secretary S Vijayakumar in his speech, “Our Budget Estimates for the incentives to the industries for this current year is ₹2000 crores. We have exhausted this in 200 days and have requested the government of Tamil Nadu for another ₹1600 crores. I think we will be doubling our targets for the current industrial current financial year.”
+
+Tamil Nadu’s Single Window portal 3.0 is under development and expected to be ready by January 2027. The new Industrial Policy is also under preparation and is expected to be ready by January 2027, he said.
+
+The Tamil Nadu Business Facilitation act has been amended to provide for clearances within 21 days along with a rule provisions for penal action in case of default. The Tamil Nadu Investment Promotion Commission has been notified and its first meeting was held on November 13, he said.
+
+In the meeting, Tamil Nadu’s investment promotion commission approved that industries may self-execute their HT and EHT power connections by procuring the equipment, accessories and installations on their own. The energy department will share the specification for self execution. This is a major shift for what we have been doing so far. In 200 days sir, for major industries out of 1209 applications received, 911 applications have been approved, he said.
+
+On SIPCOT industrial plots, out of the 97 applications received, 72 applications covering approximately 464 acres have been allotted with the process completed within a timeline of 21 days.
+
+On exports, a target of $72 billion has been given to the State by the Centre for this current financial year. We have achieved up to $33 billion up to August and certainly will surpass this target this year as well,” he said.
+
+Published on November 25, 2026
+[Source link]: https://www.thehindubusinessline.com/economy/industrial-parks-renewables-automotive-and-engineering-lead-tamil-nadus-58214-crore-investment-commitments/article71741454.ece
+
+
+===== Company info for companies mentioned in news =====
+
+Company name: spacex
+name: spacex
+symbol: None
+note: no reliable listing found
+------------------------------------------------------------------
+
+================================================================================
+

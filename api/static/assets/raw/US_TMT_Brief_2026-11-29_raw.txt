@@ -1,0 +1,219 @@
+
+
+### 1. RECENT TMT M&A ACTIVITY
+
+#### Deal 1: Amazon / Decart
+
+**Can Amazon’s Trainium chips reduce its dependence on Nvidia? The Decart acquisition offers clues** ([Link](https://www.livemint.com/companies/news/can-amazon-s-trainium-chips-reduce-its-dependence-on-nvidia-the-decart-technology-acquisition-offers-clues-11795541315149.html))
+
+- **Deal Size:** Approximately $7.5 billion, as reported by Bloomberg and cited in the article; Amazon has not disclosed terms.
+- **Deal Size Category:** Mid cap ($2 billion–$10 billion).
+- **Deal Nature:** Tuck-in / bolt-on technology acquisition.
+- **Valuation Multiples:** N/A. No transaction valuation detail beyond the reported deal size, nor Decart financials, are provided; EV/EBITDA and P/E cannot be calculated.
+- **Companies:** Amazon.com, Inc. (AMZN), a global technology company and AWS cloud provider, is acquiring Decart’s AI optimization technology and bringing its founders and other staff aboard. Decart, founded in 2023, developed software intended to improve AI workload efficiency across chips from Amazon, Nvidia (NVDA), and Google.
+- **Date Announced:** Monday, November 23, 2026, based on the article’s timing; the article does not state a specific date.
+- **Strategic Rationale:** The acquisition adds software capabilities that may make Amazon’s Trainium processors easier and more attractive for customers to adopt. Decart’s optimization stack is designed to improve workload performance and facilitate movement across chip architectures, addressing a key competitive hurdle: Nvidia’s CUDA ecosystem and developers’ migration costs. That could strengthen AWS’s custom-silicon proposition and help Amazon compete on infrastructure cost and performance. The article says nearly one million Trainium2 chips support Anthropic workloads associated with Project Rainier, while AWS and Nvidia also plan to deploy two million additional Nvidia GPUs—evidence that Amazon is expanding customer choice, not exiting Nvidia.
+- **Risk Analysis:** The reported price is substantial, but undisclosed terms and Decart financials prevent assessing purchase-price discipline. Technology integration and hiring are execution risks; optimization gains must translate into measurable customer performance or cost benefits. Developers may remain reluctant to migrate from CUDA, and customers may continue favoring Nvidia despite Trainium improvements. Amazon’s dual investment in its chips and Nvidia capacity also means the acquisition alone does not resolve AWS’s dependence on external GPU supply.
+- **Key Financials Analysis:** No Decart revenue, profitability, leverage, operating-efficiency, or capital-structure data are provided. Segment revenue, EBITDA, EBIT, net income, debt ratios, working capital, and valuation multiples are therefore unavailable.
+
+#### Deal 2: DGEN Technologies / Humanos
+
+**DGEN TECHNOLOGIES COMPLETES ACQUISITION OF EXCLUSIVE LICENSE TO HUMANOS ARTIFICIAL INTELLIGENCE TECHNOLOGY** ([Link](https://biztoc.com/x/ead5e8aa23aeb77f))
+
+- **Deal Size:** Not disclosed.
+- **Deal Size Category:** N/A; consideration is not reported, so the deal cannot be placed in the specified value bands.
+- **Deal Nature:** Tuck-in / technology-asset acquisition via exclusive license.
+- **Valuation Multiples:** N/A. No consideration, financials, or valuation data are provided.
+- **Companies:** DGEN Technologies Corp. (CSE: DGEN) completed the acquisition of an exclusive license to Humanos’ artificial intelligence technology. The provided article excerpt does not describe either company’s products, scale, or market position.
+- **Date Announced:** November 23, 2026.
+- **Strategic Rationale:** The exclusive license gives DGEN rights to Humanos AI technology, potentially adding an AI asset to DGEN’s portfolio. The excerpt does not identify the technology’s use case, commercialization plan, or expected synergies; strategic impact cannot be quantified from the available information.
+- **Risk Analysis:** Key diligence gaps include undisclosed consideration and license scope, duration, geographic coverage, and any performance or royalty obligations. Commercial value depends on whether DGEN can integrate and monetize the technology; the excerpt provides no evidence on readiness, customers, or revenue potential. Limited disclosed facts prevent assessing regulatory, technical, or competitive risks in detail.
+- **Key Financials Analysis:** No revenue, profitability, leverage, operating-efficiency, or capital-structure data are provided for DGEN or Humanos. Segment trends and valuation multiples are unavailable.
+
+### 2. MARKET DYNAMICS & SENTIMENT
+
+#### Overall TMT sentiment
+
+**Overall read-through:** The supplied evidence points to a constructive but selective TMT environment: software investment is contributing to strong U.S. growth, while AI infrastructure competition is driving strategic technology deals. At the same time, litigation over the use of software-generated commercial data highlights legal and reputational risk. These examples support specific observations, not a comprehensive sector-wide sentiment or deal-volume assessment.
+
+The macro backdrop is supportive for technology spending. The BEA revised Q3 2026 real GDP growth to a 4.3% annual rate from 3.4%, above the 3.5% Reuters consensus cited in the article. Investment contributed 3.7 percentage points to growth, and software was the biggest single contributor to the upward revision. Corporate profits from current production rose $206 billion in the quarter. However, the data describe the broader U.S. economy; they do not establish that all TMT companies or subsectors are growing at the same pace.
+
+@@@ The strongest deal signal in the supplied coverage is strategic demand for AI software that can improve chip utilization and reduce hardware constraints.
+
+#### Subsector, geography, and deal-type signals
+
+- **Software:** Software investment led the GDP upgrade, specifically intellectual-property investment, with the BEA citing revisions to software publishing prices. The data support strong aggregate investment momentum, but do not quantify software-company revenue growth or public-market performance.
+- **AI and semiconductors:** Amazon (AMZN) agreed to buy Decart’s proprietary technology and hire its three founders and AI researchers and engineers. Decart, founded in Israel in 2023, developed software that lets AI models operate across different chips. The strategic focus is software optimization in a market where Amazon is competing with Nvidia (NVDA) and developing its own custom silicon.
+- **Telecom, media, and fintech:** The supplied articles provide no specific performance, transaction, or valuation evidence for these subsectors. No relative-performance conclusion is supportable.
+- **Geography:** The macro data concern the United States. The AI transaction links a U.S. acquirer, Amazon, with Israeli-founded Decart. The Wendy’s case is a U.S. lawsuit concerning restaurant franchise pricing and NCR Voyix’s (VYX) point-of-sale software.
+- **Deal type:** Amazon’s transaction is described as a reverse acquihire: it is purchasing technology and hiring the startup’s founders and technical team. The article does not disclose consideration or say Amazon is acquiring Decart as a whole. This structure suggests a focus on securing talent and intellectual property, rather than a disclosed full-company acquisition.
+
+#### Drivers and headwinds
+
+@@@ Drivers
+
+- **Resilient investment backdrop:** Q3 investment contributed 3.7 percentage points to GDP growth; consumer spending contributed 2.8 points. Household spending growth was revised up to 4.2% from 3.8%.
+- **Demand for efficient AI compute:** Amazon says better chip utilization can support training, reinforcement learning, faster inference, and lower customer costs. Decart’s cross-chip software could help Amazon make its silicon more usable, although the article provides no quantified performance gains.
+- **Cooling price measures alongside growth:** The gross domestic purchases price index rose 2.7%, revised down 0.3 percentage point, while core PCE inflation was 2.5%. This combination is supportive of investment sentiment, but does not guarantee continued spending or easing financing conditions.
+
+@@@ Headwinds
+
+- **Competitive execution:** Decart’s technology is intended to make AI models portable across chips, but the supplied coverage does not establish whether it will materially close Amazon’s competitive gap with Nvidia or accelerate customer adoption of Amazon silicon.
+- **Legal and data-governance exposure:** A proposed class action alleges that Wendy’s (WEN) and NCR Voyix used restaurant sales and pricing data to coordinate menu prices. These are allegations, not established findings; Wendy’s and NCR Voyix did not immediately respond to Reuters’ requests for comment, according to the article.
+- **Growth composition and measurement:** Imports were the largest drag on Q3 GDP at minus 2.6 percentage points, and the software investment revision was partly offset by downward revisions to services. The BEA’s third estimate, with industry-level detail, was scheduled for December 23, 2026.
+
+#### Trading multiples and investor reactions
+
+**Trading multiples:** The supplied articles provide no public-company trading multiples, transaction valuation, or Decart financials. EV/EBITDA, P/E, and subsector comparisons therefore cannot be calculated or responsibly inferred. Amazon’s deal price is also undisclosed in the supplied acquisition coverage.
+
+**Investor and analyst reactions:** No named equity analyst or investor valuation reaction is included in the supplied material. Amazon executive Peter DeSantis said, “Every leap forward in AI starts with getting more out of every chip,” and argued that more efficient compute can improve model development and lower customer costs. In the Wendy’s litigation, one of the plaintiff’s lawyers said centralized pricing came at customers’ expense; that is the plaintiff’s position, not a court finding.
+
+#### Actionable insights for bankers and investors
+
+- **Underwrite AI assets on measurable utility:** Test whether chip-optimization software delivers demonstrable improvements in inference speed, training efficiency, cost, and portability across hardware. Do not assume strategic importance translates into standalone revenue or acquisition value.
+- **Assess talent-and-technology deal structures carefully:** For reverse acquihires such as Amazon–Decart, diligence the scope of transferred IP, employee retention, integration requirements, and any continuing obligations. The supplied articles disclose no purchase price or financial metrics.
+- **Treat software investment as a positive signal, not a valuation proxy:** GDP and investment data support a constructive demand backdrop, but do not substitute for company-level growth, margins, cash flow, or trading comparables.
+- **Include data-use controls in diligence:** For software used in pricing or franchise operations, examine who can access transaction-level data, how it is shared, and whether decision rights could raise competition-law or consumer-protection concerns.
+- **Avoid unsupported cross-sector conclusions:** The provided evidence is strongest for software and AI infrastructure; it does not support a ranking of media, telecom, or fintech performance or a market-wide multiple trend.
+
+### 3. BANKING PIPELINE
+
+The supplied article does not disclose investment-banking mandates, transactions in progress, client discussions, fees, or team capacity. Its headline indicates that Taiwan startup investment is contracting overall, while AI and semiconductors continue to attract capital. However, the article text provided is a login page rather than the substantive report. Accordingly, the headline offers only a directional market signal; it is not sufficient evidence to identify specific transactions or quantify pipeline activity.
+
+#### Deal Pipeline
+
+@@@ Live Deals:
+- No live M&A, IPO, financing, or other transactions are identified in the supplied material. Deal parties, transaction stages, and expected timing cannot be established.
+
+@@@ Mandated Deals:
+- No secured mandates or client names are disclosed. The article does not establish that any bank has been engaged on a Taiwan startup, AI, or semiconductor transaction.
+
+@@@ Pitching-Stage Deals:
+- No active pitches or client discussions are reported. AI and semiconductors are identified in the headline as areas attracting capital, but this does not confirm specific fundraising or advisory opportunities.
+
+#### Pipeline Tracking Metrics
+
+@@@ Expected Revenue/Fees:
+- The source provides no deal values, fee estimates, probability-weighted pipeline, or revenue breakdown. A defensible estimate cannot be made.
+
+@@@ Timing Projections:
+- No transaction launch, signing, closing, or IPO dates are provided. Quarterly timing forecasts would be speculative.
+
+- **Workload Allocation and Capacity Analysis**: No staffing, utilization, or workload data are included. The material does not support recommendations to hire or redeploy specific resources.
+
+- **Forecasting and Strategic Planning Implications**: Treat the headline as a limited indication of selective capital interest—not as evidence of bankable deal flow. Pipeline forecasts should rely on confirmed mandates, client discussions, transaction status, and internal fee assumptions.
+
+#### Notable Pipeline Developments and Competitive Landscape
+
+- The headline suggests a contrast between contracting startup investment in Taiwan overall and continued capital attraction in AI and semiconductors. The supplied text does not specify investment amounts, companies, investors, or the period measured, so the size and durability of this contrast cannot be assessed.
+- The only company identified in the supplied company information is CB Insights, with no reliable listing found. The article text does not connect CB Insights to a transaction, mandate, or client opportunity.
+
+#### Actionable Insights for Team Management and Business Development
+
+- **Validate before forecasting**: Obtain the full article or independent, article-supported detail before using the headline to adjust pipeline or fee forecasts.
+- **Prioritize targeted outreach, not assumed mandates**: If internal coverage identifies relevant Taiwan AI or semiconductor clients, test for concrete financing, M&A, or strategic-advisory needs. The source alone does not identify prospects.
+- **Track conversion evidence**: Record confirmed client engagement, mandate status, expected transaction timing, and fee assumptions before assigning staffing or revenue expectations.
+- **Maintain disciplined capacity planning**: Do not change analyst or associate allocation based on this source; it contains no deal or workload data.
+
+**Source:** **Taiwan startup investment contracts as AI, semiconductors attract capital** ([Link](https://www.digitimes.com/news/a20261120PD246/investment-taiwan-startup-venture-capital-semiconductors.html))
+
+### 4. STAKEHOLDER IMPACT & FORWARD-LOOKING ANALYSIS
+
+The clearest transaction evidence is Axiata Group’s proposed sale of tower operations in five markets and partial divestment of Edotco Malaysia. The articles also describe competitive and financing pressures relevant to telecom operators, but do not disclose a One NZ transaction, competing bid, or market-price reaction. The analysis below distinguishes reported figures from illustrative scenarios.
+
+#### Deal-Specific Impacts on Stakeholders
+
+- **Shareholders:** Axiata (6888.KL) expects gross proceeds of approximately RM2.2bn, or US$534m, from the Edotco transactions. Proceeds could support deleveraging and financial flexibility, but the articles do not disclose net proceeds, debt reduction targets, sale multiples, or per-share effects. The separate sale of a 15.645% stake in Edotco Malaysia to Khazanah for RM659.4m implies a transaction value of approximately RM4.2bn for 100% of that entity; this is an implied equity value, not an enterprise value. Axiata and Khazanah are each expected to own 47.355% following completion. Value creation depends on whether debt reduction and retained Malaysian growth prospects outweigh the earnings and cash flow relinquished in the disposals.
+- **Illustrative shareholder scenarios:** In a positive case, completion near the stated gross proceeds and meaningful debt reduction improve balance-sheet resilience while Axiata retains exposure to Malaysian tower growth. In a downside case, delayed completion, lower-than-expected net proceeds, or reduced tower earnings weaken the benefit. The source provides no debt, share-count, or valuation data to support a defensible share-price estimate.
+- **Employees:** The articles disclose no staffing plans or headcount impacts from the tower sales. A transfer of tower operations could affect employees moving with the assets and corporate functions supporting the divested businesses; transition, retention, and service-continuity arrangements should be assessed in diligence. No specific redundancies are reported.
+- **Competitors:** Axiata’s asset recycling coincides with its April 2025 merger of XL Axiata and Smartfren to form XLSmart, Indonesia’s third-largest telco. Axiata reports that XLSmart’s first-three-quarter revenue increased 17% and EBITDA 19.2% in local currency, alongside early merger synergies and market repair. This supports a strategy of combining operating scale while monetizing selected infrastructure, although the article does not quantify synergies separately.
+- **Customers:** No customer-level effects from the Edotco transactions are reported. Tower ownership changes need not directly alter retail plans, but customers could be affected if investment, maintenance, or coverage obligations weaken during transition. Transaction documents should protect uptime, access, and planned network investment.
+- **One NZ context:** One NZ’s new CEO, Nick Judd, takes over with first-half operational earnings up 10% to NZ$295.3m, according to the article. It cites competition from Elon Musk’s planned telco, a controversial partnership with 2degrees, and local opposition to cell towers, but provides no transaction terms or quantified customer, employee, or earnings impact. These are strategic and execution considerations, not confirmed deal outcomes.
+
+#### Market Reaction and Analyst Commentary
+
+- The supplied articles contain no share-price reactions or external analyst estimates for these transactions. Axiata’s CEO described the tower disposals as part of its “Smart Asset Manager” approach and emphasized capital recycling and balance-sheet flexibility; this is management’s rationale, not independent validation.
+- A separate article reports Michael Burry’s concerns about AI financing, data-centre funding, and rising insurance costs, highlighting Nvidia (NVDA), Oracle (ORCL), and Meta (META). It provides no debt figures or company-specific forecasts, so the concerns should be treated as sector risk signals rather than quantified valuation conclusions.
+
+#### Expected Market Reaction and Scenario Analysis
+
+- **Upside case:** If Axiata completes the proposed sales and uses proceeds to reduce debt, investors may view the actions positively as disciplined capital allocation. Completion terms and evidence of lower leverage would be key catalysts.
+- **Downside case:** Investors may focus on lost recurring tower earnings, execution risk, or weaker-than-expected proceeds. No reliable share-price change can be estimated from the supplied information.
+- **Telecom operating case:** One NZ’s earnings growth provides a positive reported operating signal, while competition, tower siting controversy, and the prospective 2degrees partnership create uncertainty. The article supplies no basis for quantifying these effects.
+
+#### Potential Counter-Bids and Similar Deals
+
+- **Counter-bids:** No competing offers or bidder interest are reported for Axiata’s tower assets. A counter-bid likelihood cannot be reliably assessed from the available facts.
+- **Follow-on transactions:** Axiata’s disposals and the XLSmart merger illustrate two complementary portfolio actions: selling infrastructure in selected markets and consolidating telecom operations. Further asset sales or operator combinations are plausible strategic options, but the articles do not identify specific prospective deals.
+
+#### Key Risks and Mitigants
+
+- **Execution and proceeds risk:** Confirm closing conditions, net cash proceeds, taxes, and use of funds; track actual debt reduction against announced objectives.
+- **Operational and customer risk:** Require continuity, access, maintenance, and service-level protections through tower transfers.
+- **Integration and retention risk:** For XLSmart and any future combinations, track synergy delivery, key-person retention, and customer service indicators.
+- **Competitive and financing risk:** One NZ should test network and partnership plans against emerging competition. AI-exposed companies should stress-test financing assumptions against the data-centre funding and insurance concerns raised in the supplied article.
+
+#### Actionable Insights for Clients and Bankers
+
+@@@ For Clients:
+- Axiata should report net proceeds, debt reduction, retained Malaysian exposure, and post-sale operating performance separately to demonstrate value realization.
+- One NZ should quantify the commercial and network implications of the 2degrees partnership and competitive threats before committing capital or changing customer propositions.
+
+@@@ For Bankers:
+- Benchmark tower-sale economics using disclosed asset-level cash flows and transaction terms before advising on valuation; the supplied figures alone do not establish sale multiples.
+- Model portfolio alternatives for telecom clients—asset monetization, shared infrastructure, or operating-company consolidation—while explicitly testing leverage, execution, and customer-continuity risks.
+
+### 5. TECH TRENDS
+
+The news points to one material technology trend: commercialization of artificial intelligence through licensing of proprietary technology. DGEN Technologies Corp. (CSE: DGEN) announced on November 23, 2026 that it completed the acquisition of an exclusive license to Humanos artificial intelligence technology. The announcement identifies the technology and the exclusive-license structure, but the supplied report does not specify the technology’s capabilities, target customers, commercial terms, or expected revenue. Accordingly, the deal signals an effort to secure rights to AI technology, but does not by itself establish product-market fit or a measurable growth trajectory.
+
+#### Artificial Intelligence and Technology Licensing
+
+- **Trend explanation:** AI is increasingly pursued through a range of strategic approaches, including internal development, partnerships, and licensing. An exclusive license can give a company defined rights to commercialize technology without acquiring the technology owner outright. Its value depends on the license scope, duration, geography, permitted use, ongoing development obligations, and the licensee’s ability to turn the technology into a marketable product. None of those details are provided in the news, so the commercial potential cannot yet be quantified.
+
+- **Companies involved:**
+  - **DGEN Technologies Corp. (CSE: DGEN):** DGEN has completed the acquisition of an exclusive license to Humanos AI technology. This gives the company a stated rights-based position in the technology, but the announcement does not describe DGEN’s intended applications, development plan, customers, or commercialization timetable.
+  - **Humanos:** Humanos is identified as the owner or source of the licensed AI technology. The supplied information does not identify its listing status, product portfolio, or continuing role in development and commercialization.
+
+- **Competitive landscape and market dynamics:** AI competition is shaped not only by ownership of technology, but also by execution: product differentiation, access to customers, integration capability, and the ability to fund ongoing development. Licensing may provide a faster or less capital-intensive route to market than building technology internally, while exclusivity can distinguish a licensee from other potential users of the same technology. However, the practical strength of DGEN’s position depends on the license’s scope and enforceability, and on whether Humanos retains relevant rights or obligations. The article provides no comparative product, customer, or market data to assess either company’s competitive standing.
+
+- **M&A and investment implications:** The announced transaction is a license acquisition, not a reported acquisition of Humanos. It illustrates a potential deal-making route for companies seeking AI exposure: securing exclusive commercialization rights rather than buying the technology owner. For investors, the announcement is a strategic indicator, not evidence of realized earnings, valuation uplift, or a completed product launch. Assessment requires the license agreement’s economics, rights, milestones, development responsibilities, and termination provisions, as well as DGEN’s funding needs and commercialization plan.
+
+#### Actionable Insights
+
+- **For bankers:** Evaluate AI licensing opportunities on the specificity and defensibility of the rights, the licensee’s route to market, and the funding required to develop and commercialize the technology. In DGEN’s case, the supplied announcement does not provide enough detail to benchmark deal economics or estimate addressable market.
+- **For investors:** Seek disclosure on intended use cases, product-development milestones, customer validation, license costs, and exclusivity terms before assigning value to the Humanos technology. Monitor whether DGEN reports concrete commercialization progress; completion of the license alone does not demonstrate adoption or revenue potential.
+
+@@@The key diligence question is whether DGEN can convert exclusive technology rights into a differentiated, funded, and commercially validated AI offering.@@@
+
+### 6. Recommended Readings
+
+@@@ Deal Name: Amazon / Decart
+- **Reading Material:** **Can Amazon’s Trainium chips reduce its dependence on Nvidia? The Decart acquisition offers clues** ([Link](https://www.livemint.com/companies/news/can-amazon-s-trainium-chips-reduce-its-dependence-on-nvidia-the-decart-technology-acquisition-offers-clues-11795541315149.html))
+- **Why This Matters:** The article explains how Decart’s AI optimization technology could improve Trainium’s appeal and help AWS compete with Nvidia’s CUDA ecosystem, making it useful context for the acquisition’s strategic rationale.
+
+@@@ Deal Name: DGEN Technologies / Humanos
+- **Reading Material:** **DGEN TECHNOLOGIES COMPLETES ACQUISITION OF EXCLUSIVE LICENSE TO HUMANOS ARTIFICIAL INTELLIGENCE TECHNOLOGY** ([Link](https://biztoc.com/x/ead5e8aa23aeb77f))
+- **Why This Matters:** The announcement provides the available details on the exclusive AI technology license. It helps clarify the nature of the transaction, while highlighting that the excerpt does not disclose the license’s financial terms or commercialization plans.
+
+### 7. MACROECONOMIC UPDATE
+
+@@@ Key Data Points:
+- **2026:** Global equities have posted year-to-date gains, alongside strong growth, but markets have also faced rate increases, emerging-market election surprises, CCC credit stress, commodity swings, and significant moves in technology stocks.
+- **2027 outlook:** Morgan Stanley expects an intact AI spending cycle, solid growth, lower oil prices, and fewer rate hikes than expected.
+- **Transcript timing:** Friday, November 27, at 2 p.m. London time; the transcript does not specify a year for this date.
+
+@@@ Main Insights:
+- **Challenging market journey:** Positive growth and equity gains have not prevented volatility and cross-asset challenges during 2026.
+- **Constructive forward view:** Morgan Stanley sees a more favorable outlook for 2027, supported by continued AI investment, solid economic growth, lower oil prices, and a less aggressive rate path.
+- **No numerical forecasts provided:** The transcript gives no specific interest-rate, inflation, growth, oil-price, or market-return forecasts.
+
+@@@ Market Commentary:
+- **Andrew Sheets, Morgan Stanley:** “The destination looks a lot better than the journey’s felt,” describing a year in which investors faced significant market challenges despite strong growth and equity gains.
+- **Morgan Stanley’s outlook:** The firm is constructive for 2027, citing an intact AI spending cycle, solid growth, lower oil prices, and fewer rate hikes than expected.
+
+@@@ TMT Sector Relevance:
+- **AI investment:** An intact AI spending cycle is a direct positive signal for technology companies exposed to AI infrastructure, semiconductors, cloud computing, and related services.
+- **Technology volatility:** The transcript notes that large moves in technology stocks contributed to investor challenges in 2026, underscoring ongoing equity-market risk for TMT.
+- **Rates and growth:** Fewer rate hikes and solid growth could support technology valuations and customer spending, although the transcript provides no specific rate or demand forecasts.
+@@@ The information used in this section is gathered from 'Thoughts on the market',by Morgan Stanley

@@ -1,0 +1,500 @@
+[TITLE]Can Amazon’s Trainium chips reduce its dependence on Nvidia? The Decart acquisition offers clues:
+[TEXT]
+Amazon said Monday that it will acquire AI startup Decart's technology and recruit its founders and other staff, thus marking the latest Big Tech deal to secure AI talent and technology.
+
+While Amazon has declined to disclose the deal's financial terms or comment on its value, Bloomberg News reported that the deal is worth around $7.5 billion.
+
+This acquisition by Amazon offers a glimpse into the company's larger ambition to reduce its dependence on Nvidia's computing ecosystem and make its own AI chips a more attractive alternative for businesses.
+
+Also Read | Amazon eyes $7.5 billion Decart deal to boost AI chip efficiency
+
+Founded in 2023, Decart has been developing software to improve the efficiency of AI workloads across different hardware platforms, including chips from Nvidia, Amazon and Google. The company has been working with Amazon since 2025 to improve the performance of its Trainium processors.
+
+The acquisition is significant because one of the biggest obstacles to Amazon's ambition of becoming a serious AI-chip supplier has not necessarily been the hardware itself, but the software ecosystem surrounding it.
+
+What is the problem Amazon wishes to solve? The advantage that Nvidia has in artificial intelligence extends well beyond the performance of its graphics processing units (GPUs).
+
+Its CUDA software platform has become deeply embedded in the workflows of AI researchers, developers and enterprises.
+
+With its years of investment in software libraries, development tools, and optimized applications, Nvidia has become the default hardware choice for a large portion of the AI industry.
+
+Even if an alternative processor offers attractive price-performance characteristics, customers will have to consider the engineering effort required to migrate their existing workloads, adapt their software, and optimize their models for a new architecture.
+
+This is where Amazon's Trainium chips come in. They are designed to address this challenge by offering customers an alternative for training and running AI models through AWS.
+
+But Amazon needs to demonstrate that the performance and cost benefits are substantial enough to justify switching, and this is exactly where Decart will be a strategic tool for the company.
+
+Also Read | Huang back as Nvidia CEO: What his return means for Colette Kress
+
+Founded in 2023, the startup offers a software engine called Decart Optimization Stack (DOS), which helps companies run AI systems faster and switch more easily between a range of AI chips, including those from Nvidia, Amazon and Google.
+
+For Amazon, this technology could make Trainium more competitive without requiring the company to depend entirely on increasingly expensive investments in additional computing capacity.
+
+Trainium is already attracting large customers Amazon has spent years developing its custom silicon chips through Annapurna Labs, which it had acquired in 2015. Its portfolio includes Graviton processors for general-purpose cloud computing, Trainium for AI training and inference and Inferentia for AI inference workloads.
+
+Trainium has gained particular strategic importance following Amazon's partnership with Anthropic.
+
+Anthropic has been using AWS infrastructure to train and serve its Claude models. According to AWS, nearly one million Trainium2 chips are being used for Anthropic's workloads associated with Project Rainier. Decart itself, Karakuri, and Poolside are some of the other Trainium customers.
+
+Amazon is not replacing Nvidia completely Despite this push towards its own custom chips, Amazon is not replacing Nvidia completely, and only in August this year, AWS and Nvidia announced an expanded partnership that includes plans to deploy two million additional Nvidia GPUs across AWS infrastructure.
+
+Amazon wants to offer customers a broader choice of computing platforms while developing its own chips as a competitive alternative.
+
+This is also where Decart's technology becomes particularly interesting.
+
+Since its optimisation stack was designed to work across different chip architectures, it could help Amazon develop software capabilities that are not limited to a single hardware platform.
+
+Also Read | SpaceX lenders worry over Elon Musk’s orbital AI data centre plans
+
+In the AI semiconductor industry, competition is no longer limited to companies capable of manufacturing the most powerful processors. It increasingly involves software, developer tools, model compatibility, networking and the ability to extract more computing performance from existing infrastructure.
+
+For Nvidia, this integrated ecosystem has been a formidable competitive advantage.
+
+For Amazon, acquiring Decart offers an opportunity to strengthen one of the areas where competing with Nvidia has historically been difficult.
+[Source link]: https://www.livemint.com/companies/news/can-amazon-s-trainium-chips-reduce-its-dependence-on-nvidia-the-decart-technology-acquisition-offers-clues-11795541315149.html
+
+
+[TITLE]Amazon to acquire Decart optimization technology and bring team aboard:
+[TEXT]
+Keep me signed in
+
+Some subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the 'Keep me signed in' box in the log-in section. This will save the password on the computer you're using to access the site.
+
+Note: If you choose to use the log-out feature, you will lose your saved information. This means you will be required to log-in the next time you visit our site.
+[Source link]: https://www.digitimes.com/news/a20261124PR200/amazon-ai-inference-acquisition-optimization.html
+
+
+[TITLE]DGEN TECHNOLOGIES COMPLETES ACQUISITION OF EXCLUSIVE LICENSE TO HUMANOS ARTIFICIAL INTELLIGENCE TECHNOLOGY:
+[TEXT]
+VANCOUVER, BC, Nov. 23, 2026 /CNW/ -- DGEN Technologies Corp. (CSE: DGEN) ("DGEN" or the "Company") is pleased to announce that it has completed its
+
+This story appeared on financialpost.com , 2026-11-23 21:35:58.
+[Source link]: https://biztoc.com/x/ead5e8aa23aeb77f
+
+
+[TITLE]Acquisition by Simcomm Science & Technology Co., Limited and Hytera Communications (UK) Corporation Limited of rights related to TTG Global Solutions Limited’s intellectual property and know-how for d:
+[TEXT]
+We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services.
+
+You have accepted additional cookies. You can change your cookie settings at any time.
+
+You have rejected additional cookies. You can change your cookie settings at any time.
+[Source link]: https://www.gov.uk/government/publications/acquisition-by-simcomm-science-technology-co-limited-and-hytera-communications-uk-corporation-limited-of-rights-related-to-ttg-global-solutions-limite
+
+
+===== Company info for companies mentioned in news =====
+
+Company name: amazon
+symbol: AMZN
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928063
+name: amazon
+------------------------------------------------------------------
+
+Company name: decart
+name: decart
+symbol: None
+note: no reliable listing found
+------------------------------------------------------------------
+
+Company name: dgen technologies corp
+name: dgen technologies corp
+symbol: None
+error: 422 Client Error: Unprocessable Entity for url: https://finnhub.io/api/v1/search?q=dgen+technologies+corp&token=d36pnjpr01qtvbtinv3gd36pnjpr01qtvbtinv40
+------------------------------------------------------------------
+
+Company name: humanos
+name: humanos
+symbol: None
+note: no reliable listing found
+------------------------------------------------------------------
+
+Company name: hytera communications (uk) corporation limited
+name: hytera communications (uk) corporation limited
+symbol: None
+note: non-listable or generic entity
+------------------------------------------------------------------
+
+Company name: nvidia
+symbol: NVDA
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928066
+name: nvidia
+------------------------------------------------------------------
+
+Company name: simcomm science & technology co., limited
+name: simcomm science & technology co., limited
+symbol: None
+note: non-listable or generic entity
+------------------------------------------------------------------
+
+Company name: ttg global solutions limited
+name: ttg global solutions limited
+symbol: None
+note: non-listable or generic entity
+------------------------------------------------------------------
+
+================================================================================
+
+[TITLE]BEA lifts Q3 GDP to 4.3% as software investment drives the upgrade:
+[TEXT]
+The BEA lifted Q3 2026 GDP growth to a 4.3% annual rate from 3.4%, with the revision led by software investment and corporate profits up $206.0 billion.
+
+The Bureau of Economic Analysis revised third-quarter 2026 real GDP growth up 0.9 percentage point to a 4.3 percent annual rate in its second estimate released November 25, and the biggest single lift came from software.
+
+The figure, up from October’s advance estimate of 3.4 percent and above the 3.5 percent Reuters consensus, nearly doubles the second quarter’s 2.2 percent pace. Corporate profits from current production rose $206.0 billion in the quarter, against a $384.0 billion increase in Q2, and current-dollar GDP growth was revised to 6.2 percent from 5.6 percent.
+
+Software led the revision
+
+The BEA said the upgrade “was revised up 0.9 percentage point from the advance estimate, primarily reflecting upward revisions to investment and consumer spending.” The release states that “the revision to investment was led by an upward revision to intellectual property products, notably software, based primarily on revisions to the U.S. Bureau of Labor Statistics’ Producer Price Index for system and application software publishing, excluding maintenance, tech support and games.”
+
+Investment added 3.7 percentage points to the quarter’s growth, consumer spending 2.8 points. Household spending was revised up to 4.2 percent growth from 3.8 percent, and real final sales to private domestic purchasers, which strips out government, inventories and trade, rose 5.8 percent, revised up 0.9 percentage point.
+
+The software investment lift was partly offset by a downward revision to services, led by health care on new Census Quarterly Services Survey data.
+
+Prices cooled alongside the growth
+
+The price index for gross domestic purchases rose 2.7 percent, revised down 0.3 percentage point, a sharp slowdown from 5.6 percent in Q2. The PCE price index rose 2.1 percent and core PCE rose 2.5 percent, both unchanged from the advance estimate. Real gross domestic income rose 4.4 percent, against a revised 2.3 percent in Q2.
+
+The growth was broad: investment, consumer spending and government spending all contributed, partly offset by a decrease in exports, with imports the largest drag at minus 2.6 points.
+
+The BEA’s third estimate of Q3 GDP, with industry-level detail, is due December 23, 2026.
+[Source link]: https://www.valuewalk.com/us-q3-gdp-second-estimate-4-3-percent/
+
+
+[TITLE]Amazon’s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia:
+[TEXT]
+Jensen Huang’s comeback as Nvidia’s CEO is understandably making waves, leaving people wondering
+[Source link]: https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/
+
+
+[TITLE]Amazon to acquire AI startup Decart's chip software, hire founders:
+[TEXT]
+Amazon is scooping up much of the technology and talent behind artificial intelligence startup Decart, marking the latest reverse acquihire deal by a major tech company.
+
+In a Monday blog post, Amazon said it agreed to purchase Decart's "proprietary technology" and hire the startup's three founders, as well as their AI researchers and engineers.
+
+The Israeli startup, founded in 2023, is best known for its software that lets developers sync their AI models across different chips, allowing them to switch hardware quickly, known as the Decart Optimization Stack.
+
+"Every leap forward in AI starts with getting more out of every chip," Peter DeSantis, a senior vice president at Amazon who oversees foundation models, custom silicon and quantum computing development, said in a statement. "More efficient compute means better training, better reinforcement learning, faster inference, and better models for customers at a lower cost."
+
+DeSantis added, "From our earliest work with Decart, we knew they were the kind of technologically fearless team who would help us push it even further."
+[Source link]: https://www.cnbc.com/2026/11/23/amazon-decarts-ai-acquisition.html
+
+
+[TITLE]California Wendy’s customer is suing the burger chain and the company behind its checkout software, alleging they worked together to raise menu prices across the US:
+[TEXT]
+How Wendy’s allegedly used data from its checkout software
+
+Join conversation View All Comments → Share your thoughts in the comments Post Comment Be respectful · TOI community guidelines
+
+Poll Vote & Share your view Do you believe that fast-food chains should be allowed to coordinate menu prices? Yes, it's necessary for consistency. No, each restaurant should set its own prices. 3k+ users shared opinion today 5k+ users already voted today 3k+ users shared opinion today Share Opinion
+
+A longtime Wendy’s customer in California is suing the fast-food chain and NCR Voyix, the company behind its checkout software. According to a report by the news agency Reuters, the lawsuit alleges that they worked together to raise menu prices across the US. Andy Garcia says Wendy’s used detailed sales data from independently owned restaurants to coordinate prices, leaving customers like him paying more than they would have if the locations had competed on price. He filed the proposed class action 3 in federal court in Maryland.Garcia says he eats at Wendy’s at least once a week. He is asking to represent people who bought one or more menu items at any US Wendy’s from January 1, 2022, whether the restaurant was run by a franchisee or by Wendy’s itself. The suit seeks monetary damages and a court order to stop the alleged pricing coordination.At the centre of the lawsuit is Aloha, the point-of-sale system supplied by NCR Voyix. The complaint says Wendy’s required franchisees to use the software and provide detailed sales and pricing information, the Reuters report noted. That included data from individual transactions. Garcia alleges that Wendy’s pooled and shared that information across its restaurant network and used it to coordinate menu prices.ReutersThe case turns on who actually decided what customers paid. Restaurants can carry the same Wendy’s name while operating under different owners. Garcia argues that those owners should have been able to compete for customers by setting their own prices. The complaint alleges that Wendy’s instead became a “common decision-maker” for thousands of locations. In Garcia’s account, that arrangement removed an incentive for individual operators to charge less.Allen Neumark, one of Garcia’s lawyers, said Wendy’s tells investors its franchisees set their own prices. He disputed that account, saying centralised pricing came at customers’ expense. Wendy’s and NCR Voyix did not immediately respond to Reuters’ requests for comment.Wendy’s previously drew scrutiny when it discussed testing dynamic pricing, which can change prices in response to conditions such as demand. Garcia’s complaint focuses on how prices were set across restaurants and the role their sales data allegedly played in those decisions.The case follows a separate lawsuit filed against McDonald’s in October over its use of technology to guide menu prices at US franchises. McDonald’s has denied wrongdoing.
+[Source link]: https://timesofindia.indiatimes.com/technology/tech-news/california-wendys-customer-is-suing-the-burger-chain-and-the-company-behind-its-checkout-software-saying-they-worked-together-to-raise-menu-prices-across-the-us/articleshow/136158286.cms
+
+
+===== Company info for companies mentioned in news =====
+
+Company name: amazon
+symbol: AMZN
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928069
+name: amazon
+------------------------------------------------------------------
+
+Company name: decart
+name: decart
+symbol: None
+note: no reliable listing found
+------------------------------------------------------------------
+
+Company name: ncr voyix
+symbol: VYX
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928071
+name: ncr voyix
+------------------------------------------------------------------
+
+Company name: nvidia
+symbol: NVDA
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928072
+name: nvidia
+------------------------------------------------------------------
+
+Company name: wendy’s
+symbol: WEN
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928074
+name: wendy’s
+------------------------------------------------------------------
+
+================================================================================
+
+[TITLE]Taiwan startup investment contracts as AI, semiconductors attract capital:
+[TEXT]
+Keep me signed in
+
+Some subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the 'Keep me signed in' box in the log-in section. This will save the password on the computer you're using to access the site.
+
+Note: If you choose to use the log-out feature, you will lose your saved information. This means you will be required to log-in the next time you visit our site.
+[Source link]: https://www.digitimes.com/news/a20261120PD246/investment-taiwan-startup-venture-capital-semiconductors.html
+
+
+===== Company info for companies mentioned in news =====
+
+Company name: cb insights
+name: cb insights
+symbol: None
+note: no reliable listing found
+------------------------------------------------------------------
+
+================================================================================
+
+[TITLE]One NZ’s new chief executive Nick Judd on AI, the threat from Elon Musk and celltowers in your street:
+[TEXT]
+Favourite book: Prisoners of Geography by Tim Marshall – a decade-old book but still very relevant on why geography is a driver of some of the current geopolitical instability.
+
+Favourite podcast: Between Two Beers
+
+Last series streamed: My family enjoys watching The Rookie so I’m waiting for the next series to come out.
+
+Favourite sports team: One New Zealand Warriors
+
+Favourite holiday destination: Coromandel – toss-up between Wharekaho (north of Whitianga) and Pāuanui
+
+He saw the world in a series of senior roles for Air New Zealand. Now, after a stint as the telco’s chief financial officer, Nick Judd has become One New Zealand’s chief executive at a time when Elon Musk is hatching a plan for his own telco, a controversial partnership with 2degrees is in the works and unwanted cellphone towers are causing fresh controversy.
+
+Nick Judd takes the reins of One NZ (formerly Vodafone NZ) after two boisterous chief executives, Russell Stanners (now a director of 2degrees) and Jason Paris (who last month became chief executive of Les Mills International).
+
+“I’m incredibly fortunate because the company that those two CEOs helped build is in really good shape,” Judd says.
+
+He’s not just being polite. One NZ, owned by NZX-listed Infratil, has been growing over the past three years in what’s been a tough market (just ask Spark).
+
+In the first half of the current financial year, it delivered operational earnings that increased 10% to $295.3 million.
+
+Gains were made in the hard-fought post-paid (contract plan) mobile market. In earnings terms, it outshone the most valuable asset in Infratil’s stable, CDC Data Centres (which make a $204m operating profit).
+
+New One NZ chief executive Nick Judd. Photo / Jason Dorday
+
+Stanners threw a Christmas party that featured an elephant and monkey, and various human dancers not wearing much more than the animals.
+
+Paris often addressed customer complaints (or issued his own
+[Source link]: https://www.nzherald.co.nz/business/one-nzs-new-chief-executive-nick-judd-on-ai-the-threat-from-elon-musk-and-celltowers-in-your-street/premium/2ASKRRSYVBDJ5BFJCBKTYF57OI/
+
+
+[TITLE]America’s biggest investor Michael Burry warns of AI bubble as Nvidia, Oracle and Meta face rising debt risks:
+[TEXT]
+Michael Burry shares warning on AI financing
+
+Rising insurance costs
+
+Nvidia, Oracle and Meta among companies highlighted
+
+Data center financing under strain
+
+Join conversation View All Comments → Share your thoughts in the comments Post Comment Be respectful · TOI community guidelines
+
+Long-time AI sceptic
+
+America’s biggest investor Michael Burry who predicted the housing crash of 2008, has once again raised concerns
+[Source link]: https://timesofindia.indiatimes.com/technology/tech-news/americas-biggest-investor-michael-burry-warns-of-ai-bubble-as-nvidia-oracle-and-meta-face-rising-debt-risks/articleshow/136221559.cms
+
+
+[TITLE]Axiata advances strategy with towers M&A deals:
+[TEXT]
+Pan-Asian operator Axiata Group has struck a number of tower asset M&A deals that, the company says, “represent an important milestone in the execution of [its] Axiata28: Advancing Asia” strategy and strengthen its financial position.
+
+The deals, which involve the various local operations of its Edotco telecom towers subsidiary, were announced just ahead of its latest results, which highlighted progress in its key telecom services markets (Malaysia, Indonesia, Sri Lanka, Bangladesh and Cambodia).
+
+More on those numbers later – first, the latest M&A deals.
+
+The operator is revamping its asset portfolio with the sale of its tower operations in a number of markets and the formation of a joint venture in Malaysia.
+
+Currently, Axiata’s towers are managed by its Edotco subsidiary, but it is selling its tower operations in the Philippines, Indonesia, Bangladesh, Pakistan and Cambodia to a consortium led by Macquarie Asset Management, “enabling Axiata to realise value from its international portfolio and strengthen its financial position”.
+
+Macquarie is acquiring the assets in the Philippines, while private equity firm Osiris is buying the operations in Bangladesh and Pakistan, OCK Group is buying the towers in Cambodia and Tower Bersama is acquiring the Edotco operations in Indonesia.
+
+Axiata is also selling a 15.645% stake in Edotco Malaysia to Khazanah Nasional (Malaysia’s sovereign wealth fund) for 659.4m Malaysian ringgit ($160m). Once the transactions are complete, Axiata and Khazanah will each own 47.355% of Edotco Malaysia. “The proposed transactions will enable Axiata to realise value from Edotco’s international businesses while continuing to build value in its Malaysian telecommunications infrastructure operations, where it sees significant long-term growth potential,” the operator stated.
+
+Axiata expects the Edotco deals to generate gross proceeds of approximately 2.2bn Malaysian ringgit [$534m], allowing it to reduce its debt pile and strengthen its balance sheet. The operator stated that the “proposed transactions represent an important milestone in the execution of ‘Axiata28: Advancing Asia’, demonstrating the group’s Smart Asset Manager approach through value realisation, disciplined capital allocation and balance sheet strengthening, while retaining meaningful participation in Edotco Malaysia’s future growth and value creation.”
+
+A previous M&A deal that was also part of the Smart Asset Manager approach that underpins its overall strategy was the merger of XL Axiata and Smartfren in April 2025 to form XLSmart, the third-largest telco in Indonesia. And according to Axiata, that merger is paying off.
+
+Axiata Group reported revenues of 8.78bn Malaysian ringgit ($2.13bn) for the first nine months of the year, roughly in line with the same period last year but, at constant currency exchange rates, the sales were up by 9.3%. By the same measure, earnings before interest, taxes, depreciation and amortisation (EBITDA) improved by 12.8% to 4.1bn Malaysian ringgit ($996m).
+
+The operator singled out the performance of XLSmart, which this year has benefitted from “the early delivery of merger synergies and continued market repair in Indonesia”: In its local currency, XLSmart’s revenues for the first three quarters of this year increased by 17% to almost 35.8tn Indonesian rupiah ($1.94bn) while EBITDA grew by 19.2% to 16.3tn rupiah ($880m).
+
+Nik Rizal Kamil, group CEO and managing director of Axiata, stated: “Our results show ‘Axiata28: Advancing Asia’ translating into stronger performance… Our focus is on turning stronger business performance into sustainable cash generation and long-term value, while managing Axiata’s capital with the same discipline… The proposed Edotco transactions further demonstrate our Smart Asset Manager approach in action, positioning us to realise value, recycle capital and further strengthen our financial resilience and flexibility upon completion. This is ‘Axiata28: Advancing Asia’ in execution, building stronger businesses through active portfolio management and disciplined capital allocation.”
+
+- Ray Le Maistre, Editorial Director, TelecomTV
+[Source link]: https://www.telecomtv.com/content/access-evolution/axiata-advances-strategy-with-towers-m-a-deals-56764/
+
+
+[TITLE]CNA Now: Tougher penalties for dangerous driving and new mobile phone restrictions from Dec 1, plus other news:
+[TEXT]
+SINGAPORE: Singapore motorists will face stricter road traffic rules from Dec 1, including a ban on drivers holding mobile phones while their vehicles are moving, the Ministry of Home Affairs announced on Friday (Nov 27).
+
+A new offence of purposeful endangerment will also take effect, carrying mandatory jail terms of up to 15 years for those convicted.
+
+Maximum jail terms for dangerous driving causing grievous hurt will also increase, while maximum fines for existing speed limiter offences will rise tenfold.
+
+Follow our live blog for the latest developments and other news throughout the day.
+[Source link]: https://www.channelnewsasia.com/singapore/cna-now-nov-27-live-blog-6584836
+
+
+===== Company info for companies mentioned in news =====
+
+Company name: axiata
+symbol: 6888.KL
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928080
+name: axiata
+------------------------------------------------------------------
+
+Company name: keppel
+symbol: BN4.SI
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928083
+name: keppel
+------------------------------------------------------------------
+
+Company name: m1
+name: m1
+symbol: None
+note: no reliable listing found
+------------------------------------------------------------------
+
+Company name: meta
+symbol: META
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928086
+name: meta
+------------------------------------------------------------------
+
+Company name: nvidia
+symbol: NVDA
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928086
+name: nvidia
+------------------------------------------------------------------
+
+Company name: one nz
+name: one nz
+symbol: None
+note: no reliable listing found
+------------------------------------------------------------------
+
+Company name: oracle
+symbol: ORCL
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928089
+name: oracle
+------------------------------------------------------------------
+
+Company name: starhub
+symbol: CC3.SI
+market_cap: None
+pe: None
+enterprise_value: None
+ebitda: None
+revenue: None
+net_income: None
+cap_bucket: None
+as_of: 1795928091
+name: starhub
+------------------------------------------------------------------
+
+================================================================================
+
+[TITLE]DGEN TECHNOLOGIES COMPLETES ACQUISITION OF EXCLUSIVE LICENSE TO HUMANOS ARTIFICIAL INTELLIGENCE TECHNOLOGY:
+[TEXT]
+VANCOUVER, BC, Nov. 23, 2026 /CNW/ -- DGEN Technologies Corp. (CSE: DGEN) ("DGEN" or the "Company") is pleased to announce that it has completed its
+
+This story appeared on financialpost.com , 2026-11-23 21:35:58.
+[Source link]: https://biztoc.com/x/ead5e8aa23aeb77f
+
+
+===== Company info for companies mentioned in news =====
+
+Company name: dgen technologies corp
+name: dgen technologies corp
+symbol: None
+error: 422 Client Error: Unprocessable Entity for url: https://finnhub.io/api/v1/search?q=dgen+technologies+corp&token=d36pnjpr01qtvbtinv3gd36pnjpr01qtvbtinv40
+------------------------------------------------------------------
+
+Company name: humanos
+name: humanos
+symbol: None
+note: no reliable listing found
+------------------------------------------------------------------
+
+================================================================================
+
